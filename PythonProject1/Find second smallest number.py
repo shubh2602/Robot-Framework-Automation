@@ -18,6 +18,6 @@ def sec_largest(lst):
             sec_smallest = lst[i]
     return sec_smallest
 
-list = [2,4,3,8,10]
+list = [1,2,4,3,8,10]
 print(sec_largest(list))
 
