@@ -3,4 +3,4 @@ def Find_missing_number_from_list(lst):
         if i not in lst:
             return i
         
-print(Find_missing_number_from_list([1,2,4,5]))
+print(Find_missing_number_from_list([1,2,3,4,6]))
